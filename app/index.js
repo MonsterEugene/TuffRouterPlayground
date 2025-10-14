@@ -36,6 +36,10 @@ function Point() {
 */
 import { LineChart } from "react-native-chart-kit";
 
+
+import colors from '../constants/colorSheets';
+
+
 export default function App() {
   return (
     <View style={styles.container}>
@@ -131,7 +135,7 @@ function Point() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#fff',
+    backgroundColor: colors.white,
     alignItems: 'center',
     justifyContent: 'center',
   },

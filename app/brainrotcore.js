@@ -14,6 +14,7 @@ export default function Brainrotcore() {
         <Line y1={0} x1={0} x2={100} y2={100} stroke={"red"} strokeWidth={2}/>
         <Line y1={100} y2={0} x1={0} x2={100} stroke={"black"} strokeWidth={2}/>
         <Line y1={50} y2={50} x1={0} x2={50} stroke={"grey"} strokeWidth={2} strokeDasharray={[0,1,2,4]} strokeDashoffset={3}/>
+        <Line y1={0} y2={50} x1={50} x2={50} stroke={"grey"} strokeWidth={2} strokeDasharray={[0,1,2,4]} strokeDashoffset={3}/>
       </Svg>
       <StatusBar style="auto" />
     </View>
